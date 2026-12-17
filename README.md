@@ -2,47 +2,33 @@
 
 ### Hi there 👋
 
-### 📚 Background
-I am Maria (she/her), a Quantum Informatics PhD student at the University of Edinburgh, with a passion for quantum software.
-My career thus far looks a bit like this: 
+I'm María (she/her), a Quantum Informatics PhD student at the University of Edinburgh ([Quantum Software Lab](https://www.quantumsoftwarelab.com)), supervised by Chris Heunen and Mahesh Marina. I research **distributed quantum computing**, **quantum networks**, and **quantum software/compilers**.
 
-- 2019/2024 Bsc Physics at the University of Bath
-- 2021/2022 Industrial year-long placement at Cisco's R&D Quantum Networking team.
-- 2022 Google Summer of code
-- 2023 GitHub campus expert at the University of Bath
-- 2023/2024 IBM Quantum Intern
-- 2024/2028 PhD Quantum Informatics at the University of Edinburgh
-- 2025 Quantinuum intern: see my contributions [@mariagg-quantinuum](https://github.com/mariagg-quantinuum)
-- 2026 Invited researcher (HACKAMONTH participant) at the National University of Singapore (NUS)
-- 2027 [UPCOMING] European Research Agency (ESA) Phi Lab Visiting Researcher
+I've been supported by a [Unitary Foundation microgrant](https://unitary.foundation) and a [SandboxAQ Research Excellence Scholarship](https://www.sandboxaq.com/company/scholarships), and I write about distributed quantum computing on my [blog](https://grageragarces.github.io/dqc_articles/).
 
-You can find the full story on [LinkedIn][1].
+### 📚 Experience
+- **2027 [UPCOMING]** Visiting Researcher, European Space Agency (ESA) Φ-lab
+- **2026** Visiting Researcher, VeriQloud (Paris)
+- **2026** Invited Researcher (HACKAMONTH), CQT — National University of Singapore (NUS)
+- **2025** Compiler Intern, Quantinuum — contributions at [@mariagg-quantinuum](https://github.com/mariagg-quantinuum)
+- **2025** Research Resident, UK National Quantum Computing Centre (NQCC)
+- **2024–2028** PhD in Quantum Informatics, University of Edinburgh
+- **2023–2024** IBM Quantum Intern
+- **2023** GitHub Campus Expert, University of Bath
+- **2022** Google Summer of Code Fellow (Julia / QuantumClifford)
+- **2021–2022** Industrial Placement, Cisco R&D Quantum Networking
+- **2019–2024** BSc Physics, University of Bath
 
-### 📝 Research 
-My current research focuses on distributed quantum computing, under the supervision of Chris Heunen and Mahesh Marina.  
-I've received a [Unitary Fund microgrant](https://unitary.foundation) and a [SandboxAQ Research Excellence Scholarship](https://www.sandboxaq.com/company/scholarships) for my work on distributed quantum software.  
-I currently mantain a [blog on the topic of distributed quantum computing]([https://grageragarces.github.io/dqc](https://grageragarces.github.io/dqc_articles/)).  
-Much of my earlier work revolved around quantum networking, including protocol design and simulation using NetSquid and Python, contributions to a quantum error correction library for Julia’s QuantumClifford, comparisons of quantum and classical networks across different topologies, and Qiskit use-case programming.  
+### 👩‍💻 Selected Projects & Open Source
+**Languages & tools:** Python, Rust, C++, Julia, C · TKET, Qiskit, NetSquid, SeQUeNCe
 
-Although I no longer update it, my Quantum-tech-papers repository provides a good snapshot of my early interests before I started my PhD.
+**Projects I lead:**
+- **[HDH](https://github.com/grageragarces/HDH)** (*JOSS 2026*): Model-agnostic hypergraph IR and partitioning library for distributed quantum computing.
+- **[Bench-network-applications](https://github.com/grageragarces/Bench-network-applications)**: Benchmarking and workload-characterization suite for quantum-network applications (NetSquid & SeQUeNCe).
+- **[how-to-fool-the-masses-qc](https://github.com/grageragarces/how-to-fool-the-masses-qc)**: Community field guide to misleading performance reporting in quantum computing.
+- **[DQC Articles](https://grageragarces.github.io/dqc_articles/)** & **[Tutorials](https://grageragarces.github.io/Tutorials/)**: Technical writing and practical setup guides for DQC software.
 
-I completed my BSc dissertation in 2024, which involved modelling photon pair generation in a dual-rail lithium niobate photonic nanowire setup. This work was supervised by Dr. Andriy Gorbach and Dr. Peter Mosley at the University of Bath, in collaboration with my project partner Christian Williams.
+**Open-source contributions:** [MQT Bench](https://github.com/munich-quantum-toolkit/bench), [Qiskit](https://github.com/Qiskit/qiskit), [QuantumClifford.jl](https://github.com/QuantumSavory/QuantumClifford.jl), [SeQUeNCe](https://github.com/sequence-toolbox/SeQUeNCe), Quantum Universal Education, and bqb Quantum Youth.
 
-### 👩‍💻 Code 
-
-My top languages are: Python, C++, Rust, Julia & C.
-
-I have experience using: TKET, Qiskit, as well as various Quantum Discrete event simulators, such as Netsquid and SeQUeNCe. 
-In my repositories, you can find examples of my Quantum Discrete event simulations (Python) as well as my personal academic quantum paper library, and one of my projects based on multidimentional superconducting materials (C).
-In terms of open source I have worked/contributed to the following repos:
-- MQT bench: a public highly used quantum circuit benchmarking suite.
-- Qiskit: an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and algorithms. 
-- QuantumClifford: a simulator of Clifford circuits, graph states, and other quantum Stabilizer formalism tools. 
-- Quantum Universal Education: a community-driven, open-source educational website for learning about all aspects of quantum computing across the full stack, from hardware to algorithms.
-- bqb Quantum Youth: a community-driven, open-source educational series of quantum tutorials for high-school students.
-- SeQUeNCe: an open source Simulator of QUantum Network Communication that allows modeling of quantum networks including photonic network components, control protocols, and applications. that allows modeling of quantum networks including photonic network components, control protocols, and applications. 
-
-### You can find me on: [LinkedIn][1], [Bluesky][2], and [Google Scholar][3].
-[1]: https://www.linkedin.com/in/maria-gragera-garces/
-[2]: https://bsky.app/profile/grageragarces.github.io
-[3]: https://scholar.google.com/citations?user=QydE450AAAAJ&hl=en
+### 🔗 Find me on
+[Website](https://grageragarces.github.io) · [Google Scholar](https://scholar.google.com/citations?user=QydE450AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/maria-gragera-garces/) · [Bluesky](https://bsky.app/profile/grageragarces.github.io) · [YouTube](https://www.youtube.com/@MariaGrageraGarces)
